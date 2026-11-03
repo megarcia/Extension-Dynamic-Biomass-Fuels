@@ -43,16 +43,15 @@ namespace Landis.Extension.DynamicFuels
 
         public override void Initialize()
         {
-            Timestep                    = parameters.Timestep;
-            mapNameTemplate             = parameters.MapFileNames;
-            pctConiferMapNameTemplate   = parameters.PctConiferFileName;
-            pctDeadFirMapNameTemplate   = parameters.PctDeadFirFileName;
-            fuelTypes                   = parameters.FuelTypes;
-            disturbanceTypes            = parameters.DisturbanceTypes;
-            fuelCoefs                   = parameters.FuelCoefficients;
-            hardwoodMax                 = parameters.HardwoodMax;
-            deadFirMaxAge               = parameters.DeadFirMaxAge;
-
+            Timestep = parameters.Timestep;
+            mapNameTemplate = parameters.MapFileNames;
+            pctConiferMapNameTemplate = parameters.PctConiferFileName;
+            pctDeadFirMapNameTemplate = parameters.PctDeadFirFileName;
+            fuelTypes = parameters.FuelTypes;
+            disturbanceTypes = parameters.DisturbanceTypes;
+            fuelCoefs = parameters.FuelCoefficients;
+            hardwoodMax = parameters.HardwoodMax;
+            deadFirMaxAge = parameters.DeadFirMaxAge;
             MetadataHandler.InitializeMetadata(Timestep, mapNameTemplate,
                                                pctConiferMapNameTemplate,
                                                pctDeadFirMapNameTemplate);

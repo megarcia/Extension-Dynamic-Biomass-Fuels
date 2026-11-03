@@ -9,18 +9,13 @@ namespace Landis.Extension.DynamicFuels
 {
 
     ///<summary>
-    /// Site Variables for a fuels plug-in.
+    /// Site Variables for Fuels PlugIn.
     /// </summary>
     public static class SiteVars
     {
         public static void Initialize()
         {
             Cohorts = PlugIn.ModelCore.GetSiteVar<SiteCohorts>("Succession.UniversalCohorts");
-            if (Cohorts == null)
-            {
-                string mesg = string.Format("Cohorts are empty.  Please double-check that this extension is compatible with your chosen succession extension.");
-                throw new ApplicationException(mesg);
-            }
             FuelType = PlugIn.ModelCore.Landscape.NewSiteVar<int>();
             DecidFuelType = PlugIn.ModelCore.Landscape.NewSiteVar<int>();
             PercentConifer = PlugIn.ModelCore.Landscape.NewSiteVar<int>();
