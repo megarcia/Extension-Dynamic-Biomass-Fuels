@@ -142,8 +142,10 @@ namespace Landis.Extension.DynamicFuels
                             int sppValue = 0;
                             foreach (ICohort cohort in speciesCohorts)
                                 if ((cohort.Data.Age >= ftype.MinAge) && (cohort.Data.Age <= ftype.MaxAge))
+                                {
                                     sppValue += cohort.Data.Biomass;
-                            modelCore.UI.WriteLine("sppValue={0}, spp={1}, cohortB={2}.", sppValue, cohort.Species.Name, cohort.Biomass);
+                                    modelCore.UI.WriteLine("sppValue={0}, cohortSpp={1}, cohortBiomass={2}.", sppValue, cohort.Species.Name, cohort.Biomass);
+                                }
                             if (ftype[species.Index] == -1)
                                 forTypValue[ftype.Index] -= sppValue;
                             if (ftype[species.Index] == 1)
